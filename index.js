@@ -155,7 +155,7 @@ const chatMessages = [{
 async function getChatCompletion(text, query) {
     chatMessages.push({
         role: 'user',
-        content: `context: ${text} , Question: ${query}`
+        content: `context: ${text} , Question: ${query}, extra context: ${content}`
     });
 
     const response = await openai.chat.completions.create({
