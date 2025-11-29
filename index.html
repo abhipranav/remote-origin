@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>PopChoice</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Carter+One&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <div class="main-container">
+      <header>
+        <img src="PopChoiceIcon.png" />
+        <h1>PopChoice</h1>
+      </header>
+      <main>
+        <div id="questions-screen">
+          <form>
+            <label for="ques1">What’s your favorite movie and why?</label>
+            <textarea id="ques1" type="text" name="ques1"></textarea>
+            <label for="ques2"
+              >Are you in the mood for something new or a classic?</label
+            >
+            <textarea id="ques2" type="text" name="ques2"></textarea>
+            <label for="ques3"
+              >Do you wanna have fun or do you want something serious?</label
+            >
+            <textarea id="ques3" type="text" name="ques3"></textarea>
+
+            <button id="submit-btn">Let’s Go</button>
+          </form>
+        </div>
+        <div id="results-screen">
+          <h2 id="movie-name">Movie Name</h2>
+          <textarea id="movie-desc">Movie description will go here.</textarea>
+          <button id="back-btn">Go Again</button>
+        </div>
+      </main>
+    </div>
+
+    <script type="module" src="index.js"></script>
+  </body>
+</html>
